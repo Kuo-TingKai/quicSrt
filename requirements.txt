@@ -1,0 +1,22 @@
+# QUIC & SRT 專案依賴項
+
+# QUIC 協議支援
+aioquic>=0.9.20
+h3>=0.1.1
+
+# SRT 協議支援
+# Note: Real SRT requires libsrt (C library)
+# This demo uses simplified UDP-based implementation
+# For production, install libsrt and use python-srt bindings
+
+# 網路和加密
+cryptography>=41.0.0
+certifi>=2023.7.22
+
+# 工具庫
+asyncio-dgram>=2.1.2
+click>=8.1.7
+
+# 日誌和調試
+colorlog>=6.7.0
+
